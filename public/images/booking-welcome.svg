@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 0 370 390" fill="none">
+  <defs>
+    <linearGradient id="halo" x1="101" y1="66" x2="474" y2="323" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9B777" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#7A5D37" stop-opacity=".03"/>
+    </linearGradient>
+    <linearGradient id="chair" x1="379" y1="71" x2="502" y2="259" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#AA8753"/>
+      <stop offset=".48" stop-color="#5D4730"/>
+      <stop offset="1" stop-color="#32291F"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="413" y1="246" x2="451" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4D2AB"/>
+      <stop offset=".45" stop-color="#87775D"/>
+      <stop offset="1" stop-color="#3D3932"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="207" y1="100" x2="285" y2="203" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4B68A"/>
+      <stop offset=".58" stop-color="#B87550"/>
+      <stop offset="1" stop-color="#744838"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="193" y1="68" x2="278" y2="143" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4B3A2D"/>
+      <stop offset="1" stop-color="#171816"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="184" y1="190" x2="333" y2="355" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E2C99B"/>
+      <stop offset=".48" stop-color="#B59A6D"/>
+      <stop offset="1" stop-color="#64503A"/>
+    </linearGradient>
+    <linearGradient id="scissor" x1="96" y1="142" x2="161" y2="206" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1CC"/>
+      <stop offset=".55" stop-color="#AA8D5C"/>
+      <stop offset="1" stop-color="#53442F"/>
+    </linearGradient>
+    <filter id="shadow" x="30" y="34" width="544" height="340" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <style>
+      @keyframes welcomeBob {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes toolSway {
+        0%, 100% { transform: rotate(0); }
+        50% { transform: rotate(-5deg); }
+      }
+      .welcome-chair { animation: welcomeBob 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+      .welcome-stylist { animation: welcomeBob 4.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+      .welcome-tool { animation: toolSway 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @media (prefers-reduced-motion: reduce) {
+        .welcome-chair, .welcome-stylist, .welcome-tool { animation: none; }
+      }
+    </style>
+  </defs>
+  <g transform="translate(105 0) scale(.65 1)">
+  <ellipse cx="301" cy="197" fill="url(#halo)" rx="225" ry="153"/>
+  <ellipse cx="303" cy="348" fill="#080807" fill-opacity=".4" filter="url(#shadow)" rx="232" ry="15"/>
+
+  <g class="welcome-chair" aria-label="Welcoming salon chair">
+    <path d="M398 71c0-15 12-27 27-27h33c22 0 40 18 40 40v113c0 21-17 38-38 38h-36c-15 0-27-12-27-27V71Z" fill="url(#chair)" stroke="#D3B579" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M413 77c0-9 7-16 16-16h25c15 0 27 12 27 27v93c0 14-11 25-25 25h-27c-9 0-16-7-16-16V77Z" fill="#30271E" fill-opacity=".47"/>
+    <path d="M424 101h42M424 131h42M424 161h42" stroke="#D9BE8C" stroke-opacity=".28" stroke-width="2"/>
+    <circle cx="445" cy="101" r="3" fill="#E8D2A6" fill-opacity=".7"/>
+    <circle cx="445" cy="131" r="3" fill="#E8D2A6" fill-opacity=".7"/>
+    <circle cx="445" cy="161" r="3" fill="#E8D2A6" fill-opacity=".7"/>
+    <path d="M385 194c0-10 8-18 18-18h98c13 0 23 10 23 23v21c0 15-12 27-27 27h-88c-13 0-24-11-24-24v-29Z" fill="url(#chair)" stroke="#D3B579" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M379 211h-26c-10 0-18 8-18 18v12c0 11 9 20 20 20h25M511 211h25c10 0 18 8 18 18v12c0 11-9 20-20 20h-25" stroke="#A58B60" stroke-width="10" stroke-linecap="round"/>
+    <path d="M431 246v57M465 246v57" stroke="url(#metal)" stroke-width="9"/>
+    <path d="M414 302h68l27 27H386l28-27Z" fill="url(#metal)" stroke="#D3C09B" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M388 334h120" stroke="#B6A17A" stroke-linecap="round" stroke-width="9"/>
+    <circle cx="390" cy="341" r="6" fill="#3B3831"/>
+    <circle cx="506" cy="341" r="6" fill="#3B3831"/>
+  </g>
+
+  <g class="welcome-stylist" aria-label="Stylist holding scissors and a comb">
+    <path d="M204 184c-27 5-49 23-61 47l-25 47c-5 10 0 22 10 25 8 3 17-1 21-8l37-49 30-7" fill="url(#coat)" stroke="#725D40" stroke-width="3"/>
+    <path d="m122 270-25-22c-7-6-18-4-22 4-4 7-2 16 5 20l30 19 18-6" fill="url(#skin)" stroke="#704637" stroke-width="2"/>
+    <g class="welcome-tool">
+      <path d="M95 250 76 215M102 247l-6-39" stroke="url(#scissor)" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="72" cy="207" r="12" stroke="#D7BC85" stroke-width="4"/>
+      <circle cx="97" cy="203" r="12" stroke="#D7BC85" stroke-width="4"/>
+      <circle cx="94" cy="248" r="4" fill="#E8D2A6"/>
+    </g>
+
+    <path d="M274 186c25 3 45 18 58 40l19 32c5 9 1 21-9 25-8 3-17 0-21-7l-30-37-29 1" fill="url(#coat)" stroke="#725D40" stroke-width="3"/>
+    <path d="m337 250 21-24c6-7 17-7 23 0 6 6 5 16-1 22l-26 26-18-3" fill="url(#skin)" stroke="#704637" stroke-width="2"/>
+    <g class="welcome-tool">
+      <path d="M370 239 393 160" stroke="#D8BC83" stroke-linecap="round" stroke-width="7"/>
+      <path d="M393 160v-18m-8 18v-18m16 18v-18m-24 18v-18" stroke="#D8BC83" stroke-linecap="round" stroke-width="3"/>
+    </g>
+
+    <path d="M197 128c0-34 22-57 52-57 29 0 51 24 51 57v34c0 34-23 58-51 58-29 0-52-24-52-58v-34Z" fill="url(#skin)" stroke="#734B36" stroke-width="3"/>
+    <path d="M195 130c-9-33 10-66 44-72 27-5 51 8 61 32 8 19 3 41-4 53-3-21-13-33-27-42-13 15-37 23-68 21l-6 28c-7-4-10-11-10-20Z" fill="url(#hair)" stroke="#241F1A" stroke-width="3"/>
+    <path d="M214 145c6-5 13-5 19 0m31 0c6-5 13-5 19 0" stroke="#442E25" stroke-linecap="round" stroke-width="3"/>
+    <circle cx="226" cy="153" r="3" fill="#241E1A"/>
+    <circle cx="272" cy="153" r="3" fill="#241E1A"/>
+    <path d="M239 177c7 7 15 7 22 0" stroke="#6E3F32" stroke-linecap="round" stroke-width="3"/>
+    <path d="M181 223c13-19 31-29 54-29h29c25 0 46 12 58 34l22 102H159l22-107Z" fill="url(#coat)" stroke="#756044" stroke-width="3"/>
+    <path d="m225 204 23 26 20-27" stroke="#6B5740" stroke-linejoin="round" stroke-width="3"/>
+    <path d="m247 230-6 91" stroke="#806B4D" stroke-width="2"/>
+    <circle cx="247" cy="258" r="3" fill="#5E4B35"/>
+    <circle cx="245" cy="282" r="3" fill="#5E4B35"/>
+    <path d="M198 327h135" stroke="#D9C49C" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M195 224c-15 19-25 42-32 69M294 223c15 18 25 40 31 63" stroke="#F0DBB5" stroke-opacity=".34" stroke-linecap="round" stroke-width="5"/>
+  </g>
+
+  <path d="M121 355h367" stroke="#D2B47A" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M90 350h16m390 0h16" stroke="#D2B47A" stroke-linecap="round" stroke-width="3"/>
+  </g>
+</svg>

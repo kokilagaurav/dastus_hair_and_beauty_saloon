@@ -1,0 +1,52 @@
+.reviews{padding-block:var(--section-space)}
+.reviews-heading{margin-bottom:36px}
+.reviews-heading h2{font-size:clamp(2.7rem,4.5vw,4.6rem);margin:16px 0}
+.reviews-heading>div>p:last-child{max-width:540px;color:var(--muted)}
+.review-summary{display:grid;justify-items:center;gap:6px;min-width:190px;padding:24px;border:1px solid var(--line);background:#24231f}
+.review-summary strong{font:clamp(3rem,5vw,4.5rem)/1 var(--serif);color:var(--gold-light)}
+.review-summary .review-stars{margin:0}
+.review-summary small{color:var(--muted);font-size:.68rem}
+.reviews-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,.85fr);gap:32px;align-items:start}
+.review-results{min-width:0}
+.review-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.review-card{padding:25px;background:#262521;border:1px solid var(--line);display:flex;flex-direction:column;min-width:0;min-height:250px}
+.review-card[hidden]{display:none}
+.review-number{font-size:.57rem;color:var(--gold);letter-spacing:.16em;font-weight:700;text-transform:uppercase}
+.review-stars{color:var(--gold-light);letter-spacing:.12em;margin-bottom:16px}
+.review-number+.review-stars{margin-top:16px}
+.review-card p{line-height:1.9;color:#d4ccbf;overflow-wrap:anywhere;flex:1}
+.review-card strong{font-weight:400;font-family:var(--serif);font-size:1.3rem}
+.review-card small{color:var(--muted);font-size:.67rem;margin-top:6px}
+.review-form{display:grid;gap:18px;padding:28px;border:1px solid var(--line);background:#22211e}
+.review-form h3{font:1.7rem var(--serif);margin:0}
+.review-form label{display:grid;gap:8px;font-size:.78rem;color:var(--gold-light)}
+.review-form input,.review-form select,.review-form textarea{width:100%;min-width:0;padding:12px;background:#191917;color:var(--cream);border:1px solid #655a47;font:inherit;font-size:16px}
+.review-form fieldset{margin:0;padding:0;border:0;min-width:0}
+.review-form legend{font-size:.78rem;color:var(--gold-light);margin-bottom:10px}
+.rating-options{display:flex;flex-wrap:wrap;gap:8px}
+.rating-options label{display:flex;align-items:center;justify-content:center;position:relative;min-width:42px;min-height:42px;border:1px solid var(--line);cursor:pointer}
+.rating-options input{position:absolute;opacity:0;width:1px;height:1px}
+.rating-options label:has(:checked){background:var(--gold);color:var(--ink)}
+.rating-options label:has(:focus-visible){outline:2px solid var(--gold-light);outline-offset:3px}
+.review-form>p{font-size:.74rem;color:var(--muted);margin:0;line-height:1.6}
+.review-results>.button{margin-top:18px}
+.review-results>.button[hidden]{display:none}
+@media(max-width:1000px){.reviews-layout{grid-template-columns:1fr}.review-form{max-width:720px;width:100%;justify-self:center}}
+@media(max-width:700px){.review-list{grid-template-columns:1fr}.review-form{padding:24px}}
+@media(max-width:560px){.review-summary{width:max-content;margin-top:24px}}
+
+/* Small accents on the original two-column owner and booking layouts. */
+.owner-portrait{position:relative;isolation:isolate;overflow:visible;border:1px solid var(--line);box-shadow:0 18px 40px #0003;animation:ownerPortraitFloat 7s ease-in-out infinite}
+.owner-portrait::before{content:"";position:absolute;z-index:-1;inset:7% -9%;border:1px solid rgba(224,201,152,.34);border-radius:50%;transform:rotate(-12deg);animation:ownerPortraitHalo 18s linear infinite}
+.owner-portrait img{position:relative;z-index:1;transition:transform .6s ease}
+.owner-portrait:hover img{transform:scale(1.025)}
+@keyframes ownerPortraitFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes ownerPortraitHalo{to{transform:rotate(348deg)}}
+.owner-copy .owner-role{color:var(--gold-light);font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;margin:-8px 0 24px;padding-bottom:20px;border-bottom:1px solid var(--line);max-width:280px}
+.booking{border:1px solid var(--line)}
+.booking-welcome{display:block;align-self:center;width:min(100%,360px);height:clamp(200px,24vw,280px);margin-block:auto;object-fit:contain;object-position:center}
+.booking-visit-note{margin:0;padding-top:26px;border-top:1px solid var(--line);max-width:350px}
+.booking-visit-note>p:not(.eyebrow){font-size:.88rem;color:var(--muted);line-height:1.8}
+.booking-visit-note address{font-style:normal;font-size:.82rem;color:var(--cream);margin:24px 0 10px}
+@media(max-width:900px){.booking-welcome{height:clamp(220px,40vw,300px)}.booking-visit-note{max-width:none;margin-top:25px;padding-top:20px}}
+@media(prefers-reduced-motion:reduce){.owner-portrait,.owner-portrait::before{animation:none}.owner-portrait img{transition:none}}

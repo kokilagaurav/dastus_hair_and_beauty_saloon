@@ -1,0 +1,82 @@
+export const serviceMenu = {
+  "Men's haircuts": [
+    "Crew cut",
+    "Taper",
+    "Fade",
+    "Low fade",
+    "Two-side cut",
+    "One-side cut",
+    "Buzz cut",
+    "Wolf cut",
+    "Degree cut",
+    "Mullet cut",
+    "Scissor-over-comb",
+    "Classic cut",
+    "Clipper cut",
+    "Disconnected haircut",
+    "Skin fading & blending"
+  ],
+  "Haircuts & styling": [
+    "Slide cut",
+    "Straight blunt",
+    "U blunt",
+    "Inverted blunt",
+    "Wedge blunt",
+    "Sleek cut",
+    "Asymmetrical bob",
+    "Creative haircut",
+    "Straight blow dry",
+    "In blow dry",
+    "Spiral curls",
+    "Out curls",
+    "Hot rollers",
+    "Ironing",
+    "Tong styling",
+    "Iron flip out",
+    "Diffused drying"
+  ],
+  "Colour & highlights": [
+    "Root touch-up",
+    "Global colour",
+    "Weave highlights",
+    "Slice highlights",
+    "Men's hair colouring",
+    "Frosting cap highlights",
+    "Signature shading & lotus colouring",
+    "Ombre",
+    "Balayage",
+    "Reverse balayage",
+    "Balayage & highlights",
+    "Contouring",
+    "Pre-lightening & fashion shades",
+    "2D & 3D colouring",
+    "Colour correction"
+  ],
+  "Care & treatments": [
+    "Hair spa",
+    "Scalp spa",
+    "Deep conditioning",
+    "Permanent blow dry",
+    "Keratin treatment",
+    "Cysteine treatment",
+    "Hair botox treatment",
+    "Plex treatment",
+    "Thermal permanent straightening"
+  ],
+  "Perms & beard care": [
+    "Basic perm",
+    "Spiral perm",
+    "Pony perm",
+    "Root perm",
+    "End perm",
+    "Piggyback perm",
+    "Beard trimming",
+    "Razor shaping",
+    "Men's beard spa"
+  ],
+  "Beauty": [
+    "Oxylife Tan Clean",
+    "Oxylife Natural Radiance 5 Creme Bleach",
+    "OxyGlow D-Tan Facial"
+  ]
+};

@@ -1,0 +1,17 @@
+{
+  "name": "dastus-hair-and-beauty-saloon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "check": "node --check server/index.js && node --check server/static.js && node --check server/seo.js && node --check server/reviews.js && node --check public/scripts/content.js && node --check public/scripts/main.js && node --check public/scripts/gallery.js && node --check public/scripts/motion.js && node --check public/scripts/booking.js && node --check public/scripts/whatsapp.js && node scripts/check-assets.js && node scripts/check-flow.js && node scripts/check-reviews.js && node --check public/scripts/reviews.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "i": "^0.3.7"
+  }
+}
