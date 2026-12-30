@@ -16,7 +16,7 @@ Import the GitHub repository with **Root Directory** `./` and **Framework Preset
 
 The production build copies the site and its photos to `dist/`. Vercel serves those files statically and runs `api/reviews.js` as a serverless function. To enable visitor reviews, create a **private Vercel Blob store** in the Vercel project's Storage tab and connect it to the project, then redeploy. Vercel provides the Blob credentials to the function automatically. Until the store is connected, the existing owner-provided reviews still appear but the submission button is disabled.
 
-For a custom domain, set `SITE_URL` in the Vercel project's environment variables to the full site origin, such as `https://example.com`, then redeploy. This adds canonical and social URLs, `robots.txt`, and `sitemap.xml` to the build. The WhatsApp booking flow needs no server-side configuration.
+Vercel's production domain automatically becomes the canonical site URL in the build. If you add a custom domain, set `SITE_URL` in the Vercel project's environment variables to its full origin, such as `https://example.com`, then redeploy. This updates canonical and social URLs, `robots.txt`, and `sitemap.xml`. The WhatsApp booking flow needs no server-side configuration.
 
 ## WhatsApp booking
 
@@ -28,7 +28,9 @@ Visitors can submit a service rating and review in the customer reviews section.
 
 ## Search visibility
 
-The page includes descriptive metadata and BeautySalon structured data. When the public domain is ready, set `SITE_URL` to its full origin, for example `https://your-domain.example`, before starting the server. This adds a canonical URL, social image URL, `robots.txt`, and `sitemap.xml`. Publish the site at that URL, then verify it in Google Search Console and request indexing. Metadata and a sitemap help discovery but cannot guarantee a search ranking or indexing. A domain and public hosting are required before people can find the site by name on search engines.
+The page includes the business name, Pune location, descriptive metadata, BeautySalon and WebSite structured data, a canonical URL, and a sitemap. Vercel uses its production domain automatically until `SITE_URL` is set to a custom domain. For the local Node server, set `SITE_URL` to the full public origin before starting it.
+
+After publishing, verify the production URL in Google Search Console, submit `/sitemap.xml`, and request indexing of the home page. Claim or verify the Dastus Google Business Profile and keep its name, phone, address, website, services, and photos accurate. These steps help Google discover and understand the site but do not guarantee the top search result.
 
 ## Content and images
 
