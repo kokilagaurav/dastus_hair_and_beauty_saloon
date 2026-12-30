@@ -4,7 +4,7 @@ import { dirname } from 'node:path';
 const maxBodySize = 4096;
 let pendingWrites = Promise.resolve();
 
-function validReview(value) {
+export function validReview(value) {
   return value && typeof value === 'object' && !Array.isArray(value)
     && typeof value.name === 'string' && value.name.trim().length > 0 && value.name.length <= 60
     && typeof value.text === 'string' && value.text.trim().length >= 10 && value.text.length <= 600

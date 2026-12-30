@@ -10,13 +10,21 @@ npm start
 
 Open `http://localhost:3000`. Set `PORT` to change the port. Run `npm run dev` for automatic server restarts.
 
+## Deploy on Vercel
+
+Import the GitHub repository with **Root Directory** `./` and **Framework Preset** `Other`. The checked-in `vercel.json` sets the build command to `npm run build` and the output directory to `dist`. Leave the dashboard overrides off, or set those same values. Keep **Install Command** at `npm install`. Do not use `npm run dev` as a build command.
+
+The production build copies the site and its photos to `dist/`. Vercel serves those files statically and runs `api/reviews.js` as a serverless function. To enable visitor reviews, create a **private Vercel Blob store** in the Vercel project's Storage tab and connect it to the project, then redeploy. Vercel provides the Blob credentials to the function automatically. Until the store is connected, the existing owner-provided reviews still appear but the submission button is disabled.
+
+For a custom domain, set `SITE_URL` in the Vercel project's environment variables to the full site origin, such as `https://example.com`, then redeploy. This adds canonical and social URLs, `robots.txt`, and `sitemap.xml` to the build. The WhatsApp booking flow needs no server-side configuration.
+
 ## WhatsApp booking
 
 The booking form opens a prefilled WhatsApp chat to `+91 78209 02161`. The visitor must tap **Send** in WhatsApp; opening the chat does not send the message automatically or confirm an appointment. The number lives in `public/scripts/whatsapp.js`. This click-to-chat approach does not use the paid WhatsApp Business Platform API.
 
 ## Customer reviews
 
-Visitors can submit a service rating and review in the customer reviews section. Reviews are stored in `server/data/reviews.json` and shared with site visitors; the displayed average includes the submitted reviews and the feedback already shared with the salon. Keep this file and its directory writable by the Node.js process, and use persistent disk storage when deploying so reviews survive restarts.
+Visitors can submit a service rating and review in the customer reviews section. The local Node server stores reviews in `server/data/reviews.json`. On Vercel, the API stores each review in a connected private Blob store so reviews survive deployments. The displayed average includes submitted reviews and the feedback already shared with the salon.
 
 ## Search visibility
 

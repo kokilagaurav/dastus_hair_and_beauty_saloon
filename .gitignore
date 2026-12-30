@@ -1,4 +1,7 @@
 node_modules/
+dist/
+.vercel/
+.env.local
 .env
 contact-sheet.jpg
 server/data/reviews.json

@@ -18,6 +18,7 @@ export function initReviews() {
   const averageStars = document.querySelector('#review-average-stars');
   const count = document.querySelector('#review-count');
   const moreButton = document.querySelector('#reviews-more');
+  const submitButton = form.querySelector('button[type="submit"]');
   let visibleCount = 4;
   let version = 0;
 
@@ -92,6 +93,10 @@ export function initReviews() {
     })
     .then(result => {
       if (!Array.isArray(result.reviews) || !result.reviews.every(validReview)) throw new Error('The review response was invalid');
+      if (result.storageReady === false) {
+        submitButton.disabled = true;
+        status.textContent = 'Review submissions will open soon.';
+      }
       if (version === loadVersion) {
         saved = result.reviews;
         render();
