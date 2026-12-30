@@ -5,31 +5,24 @@
 .tape-copy h2>span{display:block}
 .tape-copy>p:last-child{max-width:410px;color:#bfb5a4;line-height:1.8}
 .tape-stage{position:absolute;z-index:3;left:0;right:0;bottom:55px;height:90px;transform:translateY(var(--tape-y,0px));pointer-events:none}
-.salon-still-life{position:absolute;z-index:1;top:12px;right:clamp(20px,10vw,220px);width:530px;height:610px;pointer-events:none;perspective:1000px;transform-style:preserve-3d}
+.salon-still-life{position:absolute;z-index:1;top:32px;right:clamp(30px,11vw,230px);width:500px;height:590px;pointer-events:none;perspective:1000px;transform-style:preserve-3d}
 .salon-halo{position:absolute;inset:24px 20px 40px 8px;border-radius:50%;background:radial-gradient(ellipse at 52% 45%,#8e70403d 0,#755a2b16 43%,transparent 70%);filter:blur(10px)}
 .salon-halo:after{content:"";position:absolute;inset:23px 35px;border:1px solid #c5a36a2b;border-radius:50%;transform:rotate(-15deg)}
-.salon-mirror{position:absolute;top:15px;left:104px;width:300px;height:575px;transform-style:preserve-3d;animation:mirror-float 8s ease-in-out infinite;filter:drop-shadow(25px 30px 18px #0007)}
+.salon-mirror{position:absolute;top:15px;left:100px;width:300px;height:575px;transform-style:preserve-3d;animation:mirror-float 8s ease-in-out infinite;filter:drop-shadow(25px 30px 18px #0007)}
 .mirror-frame{position:absolute;z-index:2;top:0;left:0;width:300px;height:390px;padding:17px;border-radius:50% 50% 47% 47% / 51% 51% 49% 49%;background:linear-gradient(116deg,#6b4b28 2%,#e5c587 14%,#fff0c9 23%,#957042 38%,#4b341e 54%,#d0aa6e 72%,#f1d9a4 81%,#664622 100%);box-shadow:inset 4px 2px 4px #fff4d077,inset -9px -8px 13px #34200f99,0 0 0 3px #5b4026,0 0 0 6px #b08b54;transform:translateZ(28px)}
 .mirror-frame:after{content:"";position:absolute;inset:8px;border:1px solid #fff3cb66;border-radius:inherit;pointer-events:none}
-.mirror-glass{position:relative;width:100%;height:100%;overflow:hidden;border-radius:inherit;border:5px solid #574026;background:radial-gradient(ellipse at 72% 23%,#85796966 0,transparent 35%),linear-gradient(125deg,#14191a 4%,#373b38 30%,#1b2020 50%,#62635b 72%,#171b1b 100%);box-shadow:inset 13px 9px 22px #050706ad,inset -5px -3px 14px #cdb5893b}
-.mirror-glass:before{content:"";position:absolute;inset:-35% 23% -20% auto;width:35%;transform:rotate(30deg);background:linear-gradient(90deg,transparent,#f8edd629,transparent);filter:blur(10px)}
-.mirror-glint{position:absolute;top:-15%;left:16%;width:1px;height:110%;background:#f7ecd247;transform:rotate(31deg);box-shadow:12px 0 18px 7px #f7ecd21c}
+.mirror-glass{position:relative;width:100%;height:100%;overflow:hidden;border-radius:inherit;border:5px solid #574026;background:radial-gradient(ellipse at 66% 23%,#aaa28b35,transparent 46%),radial-gradient(ellipse at 18% 82%,#7775662b,transparent 47%),linear-gradient(145deg,#1b201f,#343938 56%,#1b211f);box-shadow:inset 13px 9px 22px #050706ad,inset -5px -3px 14px #cdb5893b}
+.mirror-glass:before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 28%,#f8edd612 46%,#f8edd622 51%,transparent 69%)}
 .mirror-neck{position:absolute;z-index:1;top:369px;left:124px;width:54px;height:52px;border-radius:12px;background:linear-gradient(90deg,#4c321d,#e1bd7f 30%,#8f683c 65%,#3d291a);transform:translateZ(13px)}
 .mirror-handle{position:absolute;top:405px;left:131px;width:41px;height:174px;border-radius:18px 18px 22px 22px;background:linear-gradient(90deg,#2d2017,#80603a 15%,#e4c38b 40%,#9c784c 68%,#302116 100%);box-shadow:inset 3px 0 3px #fff0c85c,9px 15px 18px #0007;transform:translateZ(18px) rotate(-2deg)}
 .mirror-handle:after{content:"";position:absolute;left:5px;right:5px;bottom:10px;height:10px;border-radius:50%;border-top:1px solid #f7e0aa99}
-.salon-comb{position:absolute;z-index:0;top:320px;left:5px;width:280px;height:44px;border-radius:5px 16px 8px 5px;background:linear-gradient(180deg,#513925,#bb965b 27%,#e0bd80 42%,#67472a 85%);box-shadow:8px 20px 22px #0008;transform:rotate(-43deg) rotateY(-24deg) translateZ(-22px);animation:comb-float 9s ease-in-out infinite}
-.salon-comb:before{content:"";position:absolute;top:34px;left:42px;width:218px;height:66px;background:repeating-linear-gradient(90deg,#8f693e 0 3px,#ddba7d 4px 6px,transparent 7px 10px);clip-path:polygon(0 0,100% 0,97% 100%,3% 100%);filter:drop-shadow(3px 5px 2px #0005)}
-.salon-comb span{position:absolute;z-index:1;top:8px;left:13px;width:18px;height:24px;border:2px solid #e3c48b;border-radius:50%;box-shadow:inset 1px 1px 3px #24190e}
-.salon-shears{position:absolute;z-index:3;top:265px;left:300px;width:255px;height:255px;max-width:none;transform:translateZ(75px) rotate(17deg);filter:drop-shadow(15px 22px 15px #0008);animation:shears-float 7s ease-in-out infinite}
 .tape{position:absolute;left:-5%;width:110%;height:78px;overflow:hidden;display:flex;align-items:center;white-space:nowrap;transform:rotate(-2deg);color:#e3cfaa;background:linear-gradient(180deg,#554833,#382f25);border-block:1px solid #c3a16a66;box-shadow:0 12px 24px #0005}
 .tape-flow{display:flex;width:max-content;animation:tape-marquee 38s linear infinite}
 .tape-flow span{flex:none;font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,2.6rem);font-weight:400;letter-spacing:.16em}
 .footer-contact{display:inline-block;margin-top:27px;padding-bottom:4px;border-bottom:1px solid var(--gold);color:var(--gold-light);font-size:.8rem;letter-spacing:.06em}
 @keyframes tape-marquee{to{transform:translateX(-50%)}}
 @keyframes mirror-float{0%,100%{transform:translateY(0) rotateY(-13deg) rotateX(4deg)}50%{transform:translateY(-14px) rotateY(-7deg) rotateX(1deg)}}
-@keyframes comb-float{0%,100%{transform:rotate(-43deg) rotateY(-24deg) translateZ(-22px) translateY(0)}50%{transform:rotate(-40deg) rotateY(-18deg) translateZ(-22px) translateY(-9px)}}
-@keyframes shears-float{0%,100%{transform:translateZ(75px) translateY(0) rotate(17deg)}50%{transform:translateZ(75px) translateY(-11px) rotate(21deg)}}
 @media(max-width:1100px){.salon-still-life{right:-45px;transform:scale(.83);transform-origin:top right;opacity:.8}}
 @media(max-width:800px){.tape-scene{min-height:530px}.tape-copy{padding-top:65px}.salon-still-life{top:138px;right:-125px;transform:scale(.67);opacity:.6}}
 @media(max-width:560px){.tape-scene{min-height:500px}.tape-copy{padding-top:60px;padding-bottom:155px}.tape-copy h2{font-size:clamp(2.7rem,11vw,4.2rem)}.tape-copy>p:last-child{max-width:300px;font-size:.9rem}.tape-stage{bottom:35px;height:70px}.tape{height:64px}.tape-flow span{font-size:1.4rem}.salon-still-life{top:205px;right:-210px;transform:scale(.5);opacity:.52}}
-@media(prefers-reduced-motion:reduce){.tape-flow,.salon-mirror,.salon-comb,.salon-shears{animation:none}.tape-stage{transform:none}}
+@media(prefers-reduced-motion:reduce){.tape-flow,.salon-mirror{animation:none}.tape-stage{transform:none}}
